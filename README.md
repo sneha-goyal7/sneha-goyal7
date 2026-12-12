@@ -14,7 +14,7 @@
 
 ### 💡 About Me
 
-🎯 SDE focused on **real-time, high-throughput full stack systems** — the kind that sit underneath trading platforms, order engines, and portfolio dashboards.
+🎯 Software Developer focused on **real-time, high-throughput full stack systems** — the kind that sit underneath trading platforms, order engines, and portfolio dashboards.
 
 💻 I build with the **MERN stack**, practice **DSA in C++** every day, and explore how LLMs can make developer tools smarter.
 
